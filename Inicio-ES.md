@@ -12,7 +12,7 @@ Ubíquese en la raíz de su directorio web
 `cd /var/www/html`  
 `git init`  
 `git pull https://github.com/Carlosmape/CAMS.git 0.1-alpha`  
-Ahora tiene que ejecutar `./configure.sh` para que configure el propietario de las carpetas de su sistema
+Ahora tiene que ejecutar `sudo ./configure.sh` para que configure el propietario de las carpetas de su sistema
 
 #Configurando CAMS
 Abra un navegador web y acceda al dominio de su página web y escriba en la barra de direcciones `/install/` 
