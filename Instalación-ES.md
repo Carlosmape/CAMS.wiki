@@ -21,9 +21,11 @@ Abra un navegador web y acceda al dominio de su página web y escriba en la barr
 * Language: Idioma en el que estará escrita tu página (de momento el CMS sólo está escrito en inglés) (ES, EN, FR etc.)  
 * Description: Descripción de tu página, cuenta en pocas palabras qué contenido va a abordar tu web
 * Google Analytics ID: Si existe, permite integrar google analytics con la web y permite que la rastrees, si no tienes no no quieres usarlo, simplemente dejalo en blanco.  
-* Facebook: Indica la url de tu página de Facebook asociada a tu web, para el sistema de comentarios y plugins sociales, o déjalo en blanco para no usarlos.
+* Facebook: Indica la url de tu página de Facebook asociada a tu web, para el sistema de comentarios y plugins sociales, o déjalo en blanco para no usarlos.  
 ##Set up your database connection
 * Host: Indica el dominio o IP de la máquina que aloja tu servicio de base de datos
 * User: Indica el usuario **previamente creado** para acceder a tu base de datos
 * Database name: Indica el nombre de la ase de datos (si no existe CAMS tendrá que crearla)
 * Password: Escribe la contraseña para acceder a la base de datos con el usuario indicado.   
+
+Si todo ha salido bien, CAMS creará las tablas que necesita y además creará un usuario para que puedas acceder a sistema y emezar a crear tu website. De otra forma, verás en la pantalla una serie de errores, que si nos comunicas solventaremos en la mayor brevedad posibe.
