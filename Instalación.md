@@ -1,17 +1,11 @@
 Debe tener en cuenta que su sistema ha de tener un servicio http como apache2 o lighttpd.  
 #Descargas
 Descarga la [última versión disponible](https://github.com/Carlosmape/CAMS/releases) de CAMS  
-#Instalación mediante FTTP
+#Instalación
+* ##Instalación mediante FTTP
 Tiene que descomprimir cams localmente y acceder a la carpeta "CAMS". Una vez ahí tiene que seleccionar todos los ficheros y añadirlos a la raíz de su servidor
 
-#Instalación mediante SSH
-Ubíquese en la raíz de su directorio web 
-`cd /var/www/html`  
-`git init`  
-`git pull https://github.com/Carlosmape/CAMS.git 0.1-alpha`  
-Ahora tiene que ejecutar `./configure.sh` para que configure el propietario de las carpetas de su sistema
-
-#Instalación de forma local
+* ##Instalación mediante SSH o de forma local
 Ubíquese en la raíz de su directorio web 
 `cd /var/www/html`  
 `git init`  
