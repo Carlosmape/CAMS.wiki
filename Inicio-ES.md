@@ -30,4 +30,4 @@ Abra un navegador web y acceda al dominio de su página web y escriba en la barr
 * Database name: Indica el nombre de la ase de datos (si no existe CAMS tendrá que crearla)
 * Password: Escribe la contraseña para acceder a la base de datos con el usuario indicado.   
 
-Si todo ha salido bien, CAMS creará las tablas que necesita y además creará un usuario para que puedas acceder a sistema y emezar a crear tu website. De otra forma, verás en la pantalla una serie de errores, que si reportas solventaré en la mayor brevedad posibe.
+Si todo ha salido bien, CAMS creará las tablas que necesita y además creará un usuario para que puedas acceder a sistema y emezar a crear tu website. De otra forma, verás en la pantalla una serie de errores, que si reportas solventaré en la mayor brevedad posibe. Para comprobar que todo ha salido bien, puedes acceder al dominio que has especificado como opción en los pasos anteriores y debes ver el inicio de tu blog
