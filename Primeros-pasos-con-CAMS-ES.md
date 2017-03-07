@@ -1,1 +1,1 @@
-Para acceder al panel de control de CAMS tienes que acceder a la dirección de tu web `/cams/`
+Para acceder al panel de control de CAMS tienes que acceder a la dirección de tu web añadiendo al final `/cams/` Si los pasos anteriores han salido correctamente, se cargará la pantalla de Login. Para acceder por primera vez al sistema y empezar a crear artículos y demás páginas para su web tiene que acceder como `Admin` tanto para el usuario como para la contraseña.  
