@@ -10,8 +10,11 @@ Existen una jerarquía de dos niveles en las catgorías podrías por ejemplo ten
 ##Artículos  
 Existen dos grandes grupos de páginas:
 * **Static page**: páginas estáticas que no serán mostradas en tu blog, sólo estarán visibles a través de su enlace (**Menu hidden**) o mediante el menú de la página (**Menu**).
-* **Blog article**: artículos que serán incluidos en la página principal de tu blog y listados en los diferentes widgets.    
+* **Blog article**: artículos que serán incluidos en la página principal de tu blog y listados en los diferentes widgets. 
+Todas las páginas pueden tener, además de su contenido, una imagen de cabecera, una fecha, un tipo (los mencionados anteriormente), un título (del que se en obtendrá la url) y pertenecer a una sola categoría o subcategoría.  
    
 #Acceder al panel de control  
-Para acceder al panel de control de CAMS tienes que acceder a la dirección de tu web añadiendo al final `/cams/` Si los pasos anteriores han salido correctamente, se cargará la pantalla de Login.  
-Para acceder por primera vez al sistema y empezar a crear artículos y demás páginas para su web tiene que acceder como `Admin` tanto para el usuario como para la contraseña.  
+Para acceder al panel de control de CAMS tienes que ir a la dirección de tu web añadiendo al final `/cams/`. Si los pasos anteriores han salido correctamente, se cargará la pantalla de Login.  
+Para acceder por primera vez al sistema tiene que acceder como `Admin` tanto para el usuario como para la contraseña.
+
+#[Panel de control](https://github.com/Carlosmape/CAMS/wiki/Panel-de-control-ES)  
