@@ -1,18 +1,16 @@
-CAMS es un CMS ligero y flexible. Te permite usarlo en multitud de proyectos, es fácil de instalar y empezar a usar y también muy fácil de escalar, ofreciendo la posibilidad de aumentar sus funcionalidades tanto como quieras.
+CAMS es un CMS (sistema gestor de contenido) ligero y flexible. Te permite usarlo en multitud de proyectos, es fácil de instalar y empezar a usar y también muy fácil de escalar, ofreciendo la posibilidad de aumentar sus funcionalidades tanto como quieras. ¡Descarga CAMS y empieza!
 
-Debe tener en cuenta que su sistema ha de tener un servicio http como apache2 o lighttpd.  
+Debe tener en cuenta que el sistema está en desarrollo por una sola persona y hay falta de documentación.  
 #Descargas
 Descarga la [última versión disponible](https://github.com/Carlosmape/CAMS/) de CAMS  
 #Instalación
 * ##Instalación mediante FTTP
-Tiene que descomprimir cams localmente y acceder a la carpeta "CAMS". Una vez ahí tiene que seleccionar todos los ficheros y añadirlos a la raíz de su servidor
+Tiene que descomprimir cams localmente y acceder a la carpeta "CAMS". Una vez ahí tiene que seleccionar todos los ficheros y añadirlos a la raíz de su servidor con un servicio como [FileZilla](https://filezilla-project.org/)
 
-* ##Instalación mediante SSH o de forma local
-Ubíquese en la raíz de su directorio web 
-`cd /var/www/html`  
-`git init`  
-`git pull https://github.com/Carlosmape/CAMS.git 0.1-alpha`  
-Ahora tiene que ejecutar `sudo ./configure.sh` para que configure el propietario de las carpetas de su sistema
+* ##Instalación mediante SSH o de forma local  
+`git clone https://github.com/Carlosmape/CAMS.git master`  
+`cd CAMS/`  
+`sudo ./configure.sh`  Ésto configurará su sistema para que pueda usar CAMS.
 
 #Configurando CAMS
 Abra un navegador web y acceda al dominio de su página web y escriba en la barra de direcciones `/install/` 
@@ -32,4 +30,4 @@ Abra un navegador web y acceda al dominio de su página web y escriba en la barr
 * Database name: Indica el nombre de la ase de datos (si no existe CAMS tendrá que crearla)
 * Password: Escribe la contraseña para acceder a la base de datos con el usuario indicado.   
 
-Si todo ha salido bien, CAMS creará las tablas que necesita y además creará un usuario para que puedas acceder a sistema y emezar a crear tu website. De otra forma, verás en la pantalla una serie de errores, que si nos comunicas solventaremos en la mayor brevedad posibe.
+Si todo ha salido bien, CAMS creará las tablas que necesita y además creará un usuario para que puedas acceder a sistema y emezar a crear tu website. De otra forma, verás en la pantalla una serie de errores, que si reportas solventaré en la mayor brevedad posibe.
