@@ -2,7 +2,7 @@ CAMS es un CMS ligero y flexible. Te permite usarlo en multitud de proyectos, es
 
 Debe tener en cuenta que su sistema ha de tener un servicio http como apache2 o lighttpd.  
 #Descargas
-Descarga la [última versión disponible](https://github.com/Carlosmape/CAMS/releases) de CAMS  
+Descarga la [última versión disponible](https://github.com/Carlosmape/CAMS/) de CAMS  
 #Instalación
 * ##Instalación mediante FTTP
 Tiene que descomprimir cams localmente y acceder a la carpeta "CAMS". Una vez ahí tiene que seleccionar todos los ficheros y añadirlos a la raíz de su servidor
