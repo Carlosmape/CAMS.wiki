@@ -1,0 +1,1 @@
+Para acceder al panel de control de CAMS tienes que acceder a la dirección de tu web `/cams/`
