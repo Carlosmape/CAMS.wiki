@@ -1,0 +1,1 @@
+El panel de control de CAMS aparece al iniciar sesión en `/cams`. Ofrece una vista previa de la página, número de usuarios, artículos y categorías, páginas que aparecen en el menú del blog
